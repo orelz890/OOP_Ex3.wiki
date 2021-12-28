@@ -18,6 +18,5 @@ Imagine the nodes as coordinates on a map, and the edges as a path between those
 
 ## preview:
 
-![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A4.jpeg)
-
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A4_plot.jpeg)
 
