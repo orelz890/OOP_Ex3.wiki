@@ -21,6 +21,6 @@
 |     TSP       | 0.015  | 0.012 | 0.021  | 0.009  | 0.045  | 0.584  |
 
 **Time in seconds.**
-
+![](wiki_images/A1.jpeg)
 
 
