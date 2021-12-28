@@ -45,3 +45,7 @@ Which has its own graph object.
  * tsp - Computes a list of consecutive nodes which go over all the nodes in cities.
  * save - Saves the graph info into a json file.
  * load - Loads a graph info from given json file.
+
+## UML:
+
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/MyUML.png)
