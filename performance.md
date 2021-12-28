@@ -23,4 +23,9 @@
 **Time in seconds.**
 
 
-
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A1.jpeg)
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A2.jpeg)
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A3.jpeg)
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A4.jpeg)
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/A5.jpeg)
+![](https://github.com/orelz890/OOP_Ex3/blob/main/wiki_images/1000Nodes.jpeg)
