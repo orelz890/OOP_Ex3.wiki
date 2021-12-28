@@ -5,7 +5,9 @@
 **The computer we used is Lenovo V14-IIL:**
 
 **windows 10 pro**
+
 **core i5 10TH GEN**
+
 **20 GB RAM**
 
 
